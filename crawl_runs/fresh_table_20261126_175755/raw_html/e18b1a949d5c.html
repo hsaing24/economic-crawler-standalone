@@ -1,0 +1,362 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-Hant-tw" xml:lang="zh-Hant-tw">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>頁面未找到或權限不足 - 新北市政府經濟發展局</title>
+    <link rel="shortcut icon" href="/Content/image/favicon.ico" type="image/x-icon" />
+    <style>
+        /* CSS Reset & Variable */
+        :root {
+            --primary-color: #40399B;
+            --primary-dark: #2E2880;
+            --primary-light: #5A52B8;
+            --text-dark: #333333;
+            --text-muted: #666666;
+            --bg-gradient: linear-gradient(135deg, #f5f6fa 0%, #eef1f6 100%);
+            --shadow: 0 10px 30px rgba(64, 57, 155, 0.08);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+            font-family: 'Noto Sans TC', '微軟正黑體', -apple-system, BlinkMacSystemFont, sans-serif;
+            letter-spacing: 0.1em;
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Accessibility Styles */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        .sr-only-focusable:active,
+        .sr-only-focusable:focus {
+            position: absolute;
+            width: auto;
+            height: auto;
+            top: 15px;
+            left: 15px;
+            padding: 8px 16px;
+            background: #ffbf47;
+            color: #000;
+            border: 2px solid #00b0f0;
+            border-radius: 4px;
+            z-index: 9999;
+            text-decoration: none;
+            outline: none;
+        }
+
+        .access-key {
+            color: transparent;
+            position: absolute;
+            font-size: 1px;
+            text-decoration: none;
+            user-select: none;
+        }
+
+        .access-key:focus {
+            outline: 2px solid #00b0f0 !important;
+            background: #ffbf47;
+            color: #000;
+            z-index: 100;
+            padding: 2px;
+        }
+
+        /* Layout Parts */
+        header {
+            width: 100%;
+            max-width: 1200px;
+            padding: 20px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: inline-block;
+            transition: var(--transition);
+        }
+
+        .logo-container:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+
+        .logo-container img {
+            height: 55px;
+            display: block;
+            border: none;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 30px 20px;
+        }
+
+        .error-card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            width: 100%;
+            max-width: 580px;
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+            border-top: 5px solid var(--primary-color);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .error-illustration {
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .error-code {
+            font-size: 7.5rem;
+            font-weight: 800;
+            line-height: 1;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 5px;
+            letter-spacing: -2px;
+            animation: pulseCode 3s infinite ease-in-out;
+        }
+
+        .error-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .error-description {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 35px;
+            word-break: break-all;
+        }
+
+        /* Buttons styling */
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 28px;
+            font-size: 1rem;
+            font-weight: 500;
+            border-radius: 8px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            min-width: 160px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border: 2px solid var(--primary-color);
+            box-shadow: 0 4px 12px rgba(64, 57, 155, 0.2);
+        }
+
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background-color: var(--primary-dark);
+            border-color: var(--primary-dark);
+            box-shadow: 0 6px 16px rgba(64, 57, 155, 0.35);
+            transform: translateY(-2px);
+            outline: 3px dashed rgb(0, 189, 223) !important;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover,
+        .btn-outline:focus {
+            background-color: rgba(64, 57, 155, 0.05);
+            transform: translateY(-2px);
+            outline: 3px dashed rgb(0, 189, 223) !important;
+        }
+
+        /* Footer styling */
+        footer {
+            width: 100%;
+            background-color: #ffffff;
+            border-top: 1px solid #e1e4eb;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .footer-info {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-info p {
+            margin: 3px 0;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulseCode {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.02);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 576px) {
+            .error-card {
+                padding: 40px 20px;
+                border-radius: 12px;
+            }
+
+            .error-code {
+                font-size: 5.5rem;
+            }
+
+            .error-title {
+                font-size: 1.35rem;
+            }
+
+            .button-group {
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="sr-only sr-only-focusable" title="跳到主要內容區">跳到主要內容區</a>
+
+    <!-- Top Accessibility Access Key U -->
+    <a href="#U" id="AU" name="U" title="上方選單區" class="access-key" accesskey="U">:::</a>
+
+    <header>
+        <a href="/" class="logo-container" title="返回 新北市經濟發展局 首頁">
+            <img src="/Content/image/economic-logo.svg" alt="新北市政府經濟發展局 LOGO" />
+        </a>
+    </header>
+
+    <main>
+        <!-- Center Content Accessibility Access Key C -->
+        <a href="#C" id="AC" name="C" title="主要內容區" class="access-key" accesskey="C">:::</a>
+        <span id="main-content" class="sr-only">主要內容區</span>
+
+        <div class="error-card">
+            <div class="error-illustration">
+                <div class="error-code">404</div>
+            </div>
+
+            <h2 class="error-title">頁面未找到或權限不足</h2>
+
+            <p class="error-description">
+                很抱歉，您嘗試瀏覽的網頁可能已被刪除、移至其他位置，或是目前暫時無法使用。<br />
+                請確認您輸入的網址是否正確，或可以使用下方按鈕返回。
+            </p>
+
+            <div class="button-group">
+                <a href="/" class="btn btn-primary" title="返回首頁">
+                    <svg width="16" height="16" fill="currentColor" style="margin-right: 8px; vertical-align: -2px;" viewBox="0 0 16 16">
+                        <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z" />
+                    </svg>
+                    返回首頁
+                </a>
+                <a href="#" id="btn-back" class="btn btn-outline" title="返回上一頁">
+                    <svg width="16" height="16" fill="currentColor" style="margin-right: 8px; vertical-align: -2px;" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8Z" />
+                    </svg>
+                    返回上一頁
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Accessibility Access Key Z -->
+    <a href="#Z" id="AZ" name="Z" title="下方宣告區" class="access-key" accesskey="Z">:::</a>
+
+    <footer>
+        <div class="footer-info">
+            <p>新北市政府經濟發展局 版權所有 Copyright &copy; New Taipei City Government All Rights Reserved.</p>
+            <p>地址：220242新北市板橋區中山路1段161號3、4樓</p>
+        </div>
+    </footer>
+
+    <script nonce="1S4InqwpKEixEcfjjGNGrg==">
+        document.addEventListener('DOMContentLoaded', function() {
+            var btnBack = document.getElementById('btn-back');
+            if (btnBack) {
+                btnBack.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    if (document.referrer) {
+                        history.back();
+                    } else {
+                        window.location.href = '/';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

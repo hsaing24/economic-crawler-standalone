@@ -1,0 +1,20 @@
+# Resumption Registration
+
+URL: https://www.economic.ntpc.gov.tw/Custom/Company%20Limited%20by%20Shares%EF%BC%9AResumption%20Registration
+
+## Resumption Registration
+
+Company Limited by Shares：Resumption Registration
+
+相關書件由新北市政府經濟發展局委託勤業眾信聯合會計師事務所製作，使用請注意維護相關權利。
+
+| SN | Document | Form | Example | Attention |
+| --- | --- | --- | --- | --- |
+| 1 | Resumption Registration Application | - [Resumption Registration Application.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/2b159844-e8da-463d-b581-9eca7397598d "Resumption Registration Application.doc(new window)") - [Resumption Registration Application.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/cf171cd0-2b7f-4f1a-933c-465cbb7220bd "Resumption Registration Application.odt(new window)") | - [Resumption Registration Application(example).doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/ae872487-3009-46e1-97ad-5eb82ede357f "Resumption Registration Application(example).doc(new window)") - [Resumption Registration Application(example).odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/13c04147-a05b-4727-a064-ba7d678c4a67 "Resumption Registration Application(example).odt(new window)") |  |
+| 2 | The photocopy of Government Agencies Approval Letter |  |  |  |
+| 3 | The photocopy of Authorization Letter |  |  | Should submit the photocopy of Authorizaion Letter If applicant appointed certified public accountant or a lawer. |
+| 4 | Authorization Letter for Collection | - [Authorization Letter for Collection.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/68d359f9-2422-4035-8010-edab59b568ea "Authorization Letter for Collection.doc(new window)") - [Authorization Letter for Collection.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/2c8c2005-cd2a-470c-b1fc-c47be1514a05 "Authorization Letter for Collection.odt(new window)") | - [Authorization Letter for Collection(example).doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/f2bbdeff-67a0-463a-8534-7f5f944ee0c9 "Authorization Letter for Collection(example).doc(new window)") - [Authorization Letter for Collection(example).odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/c28ff64f-c973-4551-9c3e-50457a0a291b "Authorization Letter for Collection(example).odt(new window)") |  |
+| 5 | The photocopy of Minutes of the Board of Directors’ Meeting | - [The photocopy of Minutes of the Board of Directors’ Meeting.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/93ccbfc5-d9ae-464c-9618-d1a8461855bd "The photocopy of Minutes of the Board of Directors’ Meeting.doc(new window)") - [The photocopy of Minutes of the Board of Directors’ Meeting.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/22230af7-d35f-4065-b26c-aaf527ab4a52 "The photocopy of Minutes of the Board of Directors’ Meeting.odt(new window)") |  |  |
+| 6 | The photocopy of Attendance Sheets of the Board of Directors’ Meeting | - [The photocopy of Attendance Sheets of the Board of Directors’ Meeting.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/3fed08f1-d8d9-4c1e-9a3c-5f89268b6008 "The photocopy of Attendance Sheets of the Board of Directors’ Meeting.doc(new window)") - [The photocopy of Attendance Sheets of the Board of Directors’ Meeting.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/38b22968-2a3b-43f4-aa8c-d56ab8a13423 "The photocopy of Attendance Sheets of the Board of Directors’ Meeting.odt(new window)") |  |  |
+| 7 | Table of Company Registration Fee | - [Table of Company Registration Fee.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/44610b2f-c759-4184-947c-a96cf91be225 "Table of Company Registration Fee.doc(new window)") - [Table of Company Registration Fee.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/a0dee87d-8eef-43e0-b646-a16a2c9c4444 "Table of Company Registration Fee.odt(new window)") |  | Company Registration Fee can be paid by post money order (Title: 新北市政府經濟發展局) or by cash. |
+| 8 | Processing Time |  |  | - Immediately upon Request - General Application: 4 Days(can be extend to 10 days If the case was difficult) - It takes 60 days If the application needs to be approved by the directors or other competent authorities. |

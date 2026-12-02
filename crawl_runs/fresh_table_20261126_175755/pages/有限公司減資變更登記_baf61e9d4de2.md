@@ -1,0 +1,21 @@
+# 有限公司減資變更登記
+
+URL: https://www.economic.ntpc.gov.tw/Custom/%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%B8%9B%E8%B3%87%E8%AE%8A%E6%9B%B4%E7%99%BB%E8%A8%98
+
+## 有限公司減資變更登記
+
+| 序號 | 應備書件 | 表格 | 範例 | 注意事項 |
+| --- | --- | --- | --- | --- |
+| 1 | 公司變更登記申請書 | - [公司變更登記申請書.doc](https://www.economic.ntpc.gov.tw/Api/Upload/FileMap?id=949133f0-57b6-462f-8e83-8ef5cb50ce7a "公司變更登記申請書.doc(另開新視窗)") - [公司變更登記申請書.odt](https://www.economic.ntpc.gov.tw/Api/Upload/FileMap?id=ccba34ec-de99-4dcf-a72f-626583b1031b "公司變更登記申請書.odt(另開新視窗)") | - [有限公司申請書範例-變更登記.doc](https://www.economic.ntpc.gov.tw/Api/Upload/FileMap?id=edd7846e-d5c2-47e6-b8b7-963b1238765e "有限公司申請書範例-變更登記.doc(另開新視窗)") - [有限公司申請書範例-變更登記.odt](https://www.economic.ntpc.gov.tw/Api/Upload/FileMap?id=a6db3d38-5155-4e2b-bd07-93cbcc1228ae "有限公司申請書範例-變更登記.odt(另開新視窗)") | 若同意本局核准登記後代轉營業登記或汽車運輸業核備變更資料文件，請於申請書內「勾選」或「註明」，並隨案檢送營業登記相關文件(代轉營業登記)。  - [公司組織辦理營業登記應附文件一覽表.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/ea16a40b-5634-4ca0-bf12-a46982217f4b "公司組織辦理營業登記應附文件一覽表.doc(另開新視窗)") - [公司組織辦理營業登記應附文件一覽表.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/188ccf2b-7253-4abd-93af-5c9c5e3a367a "公司組織辦理營業登記應附文件一覽表.odt(另開新視窗)") |
+| 2 | 其他機關核准函文影本 |  |  |  |
+| 3 | 股東同意書影本 | - [股東同意書影本.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/8b9041d5-7bd8-4970-9d75-aa57aa80e1cc "股東同意書影本.doc(另開新視窗)") - [股東同意書影本.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/24279de3-1cd0-4b84-9881-a8256a53af60 "股東同意書影本.odt(另開新視窗)") | - [股東同意書影本範例.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/3306c8bd-ab72-4b3d-834f-f2d9986efb96 "股東同意書影本.doc(另開新視窗)") - [股東同意書影本範例.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/eabc858c-e486-470f-9151-921489aa8dd0 "股東同意書影本.odt(另開新視窗)") | 股東需簽名或蓋章。 |
+| 4 | 公司章程影本 |  | - [有限公司章程範例.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap?id=24a1e780-b422-4698-bd6c-461bcd14ba58 "有限公司章程範例.doc(另開新視窗)") - [有限公司章程範例.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap?id=463a8731-07ba-436f-9646-06e6d19ba0cc "有限公司章程範例.odt(另開新視窗)") | 公司應依公司需求編定章程內容,本案範例僅供參考，未修改前不得列印為公司章程，直接使用。 |
+| 5 | 會計師查核報告書 |  |  |  |
+| 6 | 有限公司變更登記表2份 | - [有限公司設立登記表.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/ae69d2b6-bf49-4fd3-92f5-a16f8ad21263 "有限公司設立登記表.doc(另開新視窗)") - [有限公司設立登記表.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/3fa54876-e45a-4a70-83a0-873dce08ca67 "有限公司設立登記表.odt(另開新視窗)") | - [有限公司變更登記表範例-減資.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/80b09b63-ee01-4ebe-b64f-40ef98f3f6d2 "有限公司變更登記表範例-減資.doc(另開新視窗)") - [有限公司變更登記表範例-減資.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/3330f3a9-12ec-412b-8de2-e772c9347060 "有限公司變更登記表範例-減資.odt(另開新視窗)") |  |
+| 7 | 有限公司登記表續頁  (所營事業、董事、股東或其他負責人名單、所代表法人、經理人名單) | - [有限公司登記表續頁.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/64d895dc-a4b1-4ea7-b1f5-7c995941e45a "有限公司登記表續頁(所營事業、董事、股東或其他負責人名單、所代表法人、經理人名單).doc(另開新視窗)") - [有限公司登記表續頁.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/996f6fbf-0fac-4335-85f8-4cf7562615ca "有限公司登記表續頁(所營事業、董事、股東或其他負責人名單、所代表法人、經理人名單).odt(另開新視窗)") |  |  |
+| 8 | 委託書影本 |  |  | 如委由會計師或律師代理申請者，應加附委託書。 |
+| 9 | 領件委託書 | - [領件委託書.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/87ea0926-d65a-4444-9ea5-eaf74845d5f9 "領件委託書.doc(另開新視窗)") - [領件委託書.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/ecc88e33-7673-43c1-87e8-0c73b11c7231 "領件委託書.odt(另開新視窗)") | - [領件委託書範例.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/9b897eb7-4679-4e4f-aa91-887c80084fa5 "領件委託書範例.doc(另開新視窗)") - [領件委託書範例.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/d9007544-f181-446e-bc19-852a3d6fb803 "領件委託書範例.odt(另開新視窗)") |  |
+| 10 | 繳銷原領公司執照 |  |  | 依90年11月12日公布之修正後公司法未領執照者免附。 |
+| 11 | 法定代理人同意書 | - [法定代理人同意書.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/7d5bd6f3-bd58-4a52-93bd-86460c008d1a "法定代理人同意書.doc(另開新視窗)") - [法定代理人同意書.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/ef74cbc6-9f3e-4e7a-8410-d94d9da9f205 "法定代理人同意書.odt(另開新視窗)") |  | 股東為未成年人應附。 |
+| 12 | 各項規費一覽表 | - [各項規費一覽表.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/a17e5d03-6f35-4a73-b923-b1f26791636f "各項規費一覽表.doc(另開新視窗)") - [各項規費一覽表.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/b250a460-7f8d-4d7b-a87d-0c74ea84b8cc "各項規費一覽表.odt(另開新視窗)") |  | 規費可先行購買郵政匯票（抬頭：新北市政府經濟發展局）或以現金繳納。 |
+| 13 | 處理時限 |  |  | - 隨到隨辦（限速件櫃檯服務項目） - 一般申請：10日 - 須層轉核釋及會辦：60日 |

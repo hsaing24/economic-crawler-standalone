@@ -1,0 +1,16 @@
+{
+  "source_run": "fresh_table_20261126_175755",
+  "documents": 928,
+  "all_page_hashes_match_source": true,
+  "original_project_api_required": false,
+  "excluded": [
+    "format_fix_archives",
+    "old_runs",
+    "one_off_migration_scripts"
+  ],
+  "source_root": "C:\\Users\\USER\\Desktop\\QAbot_w_LightRAG",
+  "independent_environment_verified": true,
+  "regression_tests_passed": 6,
+  "live_smoke_pages": 1,
+  "completed_corpus_documents": 928
+}

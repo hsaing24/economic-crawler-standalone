@@ -1,0 +1,923 @@
+[
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=2685",
+    "reason": "external_redirect",
+    "target": "http://ppp.ntpc.gov.tw/index.jsp"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3277",
+    "reason": "external_redirect",
+    "target": "https://www.sme.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3280",
+    "reason": "external_redirect",
+    "target": "https://moda.gov.tw/ADI/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3256",
+    "reason": "external_redirect",
+    "target": "https://sdd.nat.gov.tw/fcas/fcms/fia/fiasLogin2.jsp"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3259",
+    "reason": "external_redirect",
+    "target": "https://serv.gcis.nat.gov.tw/fdas/fda/dangLogin.jsp"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3260",
+    "reason": "external_redirect",
+    "target": "https://serv.gcis.nat.gov.tw/pub/cmpy/cmpyInfoListAction.do"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3261",
+    "reason": "external_redirect",
+    "target": "https://serv.gcis.nat.gov.tw/caseSearch/list/QueryCsmmCaseList/queryCsmmCaseList.do"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3262",
+    "reason": "external_redirect",
+    "target": "https://serv.gcis.nat.gov.tw/Fidbweb/index.jsp"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3265",
+    "reason": "external_redirect",
+    "target": "https://building-management.publicwork.ntpc.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3266",
+    "reason": "external_redirect",
+    "target": "https://www.ris.gov.tw/app/portal/3053"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3268",
+    "reason": "external_redirect",
+    "target": "https://urban.planning.ntpc.gov.tw/NtpcURInfo/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3269",
+    "reason": "external_redirect",
+    "target": "https://ppstrq.nat.gov.tw/pps/identity/Identity/init.do"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3271",
+    "reason": "external_redirect",
+    "target": "http://www.eims-energy.tw/ecem_public/MAIN.aspx"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3272",
+    "reason": "external_redirect",
+    "target": "https://www.ndc.gov.tw/default.aspx"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3273",
+    "reason": "external_redirect",
+    "target": "https://www.moea.gov.tw/Mns/populace/home/Home.aspx"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3274",
+    "reason": "external_redirect",
+    "target": "https://www.ida.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3275",
+    "reason": "external_redirect",
+    "target": "https://www.trade.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3276",
+    "reason": "external_redirect",
+    "target": "https://www.moea.gov.tw/Mns/doit/home/Home.aspx"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3278",
+    "reason": "external_redirect",
+    "target": "https://investtaiwan.nat.gov.tw/homePage?lang=cht"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3279",
+    "reason": "external_redirect",
+    "target": "http://www.smeg.org.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3282",
+    "reason": "external_redirect",
+    "target": "https://investtaiwan.nat.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3283",
+    "reason": "external_redirect",
+    "target": "https://assist.nat.gov.tw/GIP/wSite/mp?mp=2"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3284",
+    "reason": "external_redirect",
+    "target": "http://www.ntcia.org.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3285",
+    "reason": "external_redirect",
+    "target": "http://www.tcoc.net.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3286",
+    "reason": "external_redirect",
+    "target": "https://my.land.moi.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3287",
+    "reason": "external_redirect",
+    "target": "http://gcis.nat.gov.tw/mainNew/index.jsp"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=3421",
+    "reason": "external_redirect",
+    "target": "https://i.land.ntpc.gov.tw/iland/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=4685",
+    "reason": "external_redirect",
+    "target": "https://crpd.sfaa.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=4696",
+    "reason": "external_redirect",
+    "target": "https://www.aoc.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=4697",
+    "reason": "external_redirect",
+    "target": "https://www.moeaea.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=4698",
+    "reason": "external_redirect",
+    "target": "https://www.bip.gov.tw/"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=1078",
+    "reason": "external_redirect",
+    "target": "https://service.ntpc.gov.tw/eservice/CaseData.action?itemId=103018"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Link/Index?id=1081",
+    "reason": "external_redirect",
+    "target": "https://service.ntpc.gov.tw/eservice/CaseData.action?itemId=103001"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=106%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=0f54f5f2-2169-44bc-abe6-1db077b4e196.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=105%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E7%B6%93%E7%99%BC%E5%B1%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=3f10044d-90f5-4092-a09c-2ee8a46e5d51.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=104%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E7%B6%93%E7%99%BC%E5%B1%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1-%E5%85%A8%E7%89%88_1665168969.pdf&file=32b48cf8-21e0-4483-a837-754d75006743.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=103%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E7%B6%93%E7%99%BC%E5%B1%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=f4c23cf9-b8cb-4381-bbb3-faea7bd1d933.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=102%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=2ebe5359-7083-45f4-ab31-346f04fc6188.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=1070712%E6%80%A7%E5%B9%B3%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=ff12ba7e-2d28-4447-b3cc-0860d3fe3af1.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_107%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=3b47df5d-7ab3-4df9-989c-fdabc165f24a.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_106%E5%B9%B4%E7%AC%AC3%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=160f4bb4-fb74-481c-b229-ee51f0db155f.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_106%E5%B9%B4%E7%AC%AC2%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=2e77f063-64c9-4b4b-a74a-a34d453ccc0a.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_106%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=bb1cfba7-82c4-4d84-9e28-c46ec682a25d.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_105%E5%B9%B4%E7%AC%AC3%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=f2854c35-f5fd-45d7-89ac-448e3e6d2226.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_105%E5%B9%B4%E7%AC%AC2%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=b743c98f-41f8-425f-b617-071a2df6b58d.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_105%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=b571ffae-1bd9-4766-83c2-f582e648f6ca.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E7%87%9F%E9%80%A0%E5%8F%8B%E5%96%84%E5%AE%B6%E5%BA%AD%E8%81%B7%E5%A0%B4%E7%92%B0%E5%A2%83.pdf&file=77306e1d-9fdd-4633-a02d-61ddfa01551a.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Home/Index",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/News/Page?id=5562",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E9%99%84%E4%BB%B6-115%E5%B9%B4%E5%BA%A6%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB%E6%A0%B8%E5%AE%9A-%E7%B6%93%E7%99%BC%E5%B1%80.pdf&file=5e655b7e-e452-4c5b-b50f-6e9c201c92a6.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=5-%E7%B6%93%E7%99%BC%E5%B1%80-114%E6%96%B0%E5%8C%97%E7%B6%93%E7%99%BC%E5%B1%80%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB.pdf&file=27264b82-5430-49d2-a474-57f2c89d9317.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=5-%E7%B6%93%E7%99%BC%E5%B1%80_113%E5%B9%B4%E5%BA%A6%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB.pdf&file=410a81ff-69a3-46f1-8483-611ed8084672.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=4-%E7%B6%93%E7%99%BC%E5%B1%80.pdf&file=36f7df4d-eea5-4b66-83ee-be3057a01b49.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=111%E6%96%B0%E5%8C%97%E7%B6%93%E7%99%BC%E5%B1%80%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB.pdf&file=32e655da-89bc-437b-8d35-30d2177481dc.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=110%E6%96%B0%E5%8C%97%E7%B6%93%E7%99%BC%E5%B1%80%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB.pdf&file=bf91f6e4-d1ce-4433-8505-ef4170290a9f.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=109%E5%B9%B4%E6%96%B0%E5%8C%97%E7%B6%93%E7%99%BC%E5%B1%80%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB.pdf&file=c8b02fca-fc6f-463c-a8f3-d98d453946aa.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=108%E5%B9%B4%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB.pdf&file=f2cd43fc-6536-4d5b-8f03-cb70778aa2e1.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=_%E3%80%90%E7%A0%94%E8%80%83%E6%9C%83%E5%BB%BA%E8%AD%B0%E3%80%91%E6%88%90%E6%9C%AC%E6%95%88%E7%9B%8A%E5%88%86%E6%9E%90%E5%A0%B1%E5%91%8A-%E7%B6%93%E7%99%BC%E5%B1%80%E3%80%8C%E6%9E%97%E5%8F%A3%E5%B7%A5%E4%B8%80%E3%80%8D_1120103V2.odt&file=842ec675-957a-4209-9309-2c3bb001c21d.odt",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_115%E5%B9%B4%E7%AC%AC2%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=6e010ba2-32d5-4792-88f5-b99f5e90b505.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_115%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=f555c85f-6b7d-4ca3-9e73-78999d7109f4.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_114%E5%B9%B4%E7%AC%AC2%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=b41b544b-8cc6-4558-a1d2-cc03dec5c86b.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_114%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E8%87%A8%E6%99%82%E6%9C%83%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=f635d709-7c37-4515-8820-98b72897d9bb.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_114%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=f4aa5f9b-d264-47df-9840-33f732967292.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_113%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=1a4a42ce-fd0a-40c4-b922-fc71b8216f88.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%9C%83%E8%AD%B0%E8%A8%98%E9%8C%84%28final%29%E4%BF%AE%E6%AD%A3.pdf&file=26ebc258-2a7a-4ec8-a8b2-95f85321740a.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%28FIANL%E7%89%88%E6%9C%AC%29%E6%9C%83%E8%AD%B0%E8%A8%98%E9%8C%84.pdf&file=1eb7e45f-b7ea-46bd-bdf9-07954a1dca43.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%28FINAL%290915%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84docx.pdf&file=04b90a11-5ba1-42f9-908e-018c364c9c3e.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=1110216%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=53d9ad0b-86d5-445b-8409-d1a1076d09d5.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Home/index",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%AA%A2%E6%A0%B8%E8%A1%A8%28%E9%81%B8%E7%89%A9%E8%B2%A9%E8%B3%A3%E6%A9%9F%E5%BA%97%29%20.pdf&file=b1604be6-143d-405b-89a5-fdfaa7a9d388.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%AA%A2%E6%A0%B8%E8%A1%A8%28%E9%81%B8%E7%89%A9%E8%B2%A9%E8%B3%A3%E6%A9%9F%E5%BA%97%29%20.pdf&file=96e5257d-7f2d-49eb-ab62-fb76de6e8296.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=115%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%8C%97%E5%B8%82%E7%94%A2%E6%A5%AD%E8%BC%94%E5%B0%8E%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A_1151012.pdf&file=4ff0b0ac-4fa8-4485-ba74-326917e1e8c6.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=18",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=20",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=19",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=8",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=11",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=7",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=13",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=17",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=16",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=29",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=15",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=4",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=6",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=23",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=22",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=26",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townId=27",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=2",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=3",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=4",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=5",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=6",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=7",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=8",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=9",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=10",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=11",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=12",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=13",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=14",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=15",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=16",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=17",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=18",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=19",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=20",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=21",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=22",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=23",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=24",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=25",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=26",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=27",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=28",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/FactoryTravel/Index?townid=29",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E5%8C%97%E5%B8%82%E7%94%A2%E6%A5%AD%E8%A7%80%E5%85%89%E8%BC%94%E5%B0%8E%E6%89%8B%E5%86%8A.pdf&file=e7cc3f06-2783-4e72-b6e7-f3b557afadef.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E4%BD%8F%E6%B0%91%E7%BE%8E%E9%A3%9F%E6%8C%87%E5%8D%97%E9%9B%BB%E5%AD%90%E6%89%8B%E5%86%8A.pdf&file=cb190d54-5ecf-4671-aa44-7b011031d875.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E4%BD%8F%E6%B0%91%E7%BE%8E%E9%A3%9F%E6%8C%87%E5%8D%97%E9%9B%BB%E5%AD%90%E6%89%8B%E5%86%8A%E2%80%94%E8%8B%B1%E6%96%87%E7%89%88F.pdf&file=0c85ac58-4f6c-4936-9fc0-994e4342eaf2.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=112%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E5%95%86%E7%94%A2%E6%A5%AD%E5%9C%B0%E5%9C%96%28%E6%AD%A3%E9%9D%A2%29.jpg&file=5a4b781d-7e07-46c3-bda7-a0ae42f9641f.jpg",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=112%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E5%95%86%E7%94%A2%E6%A5%AD%E5%9C%B0%E5%9C%96%28%E8%83%8C%E9%9D%A2%29.jpg&file=67f46950-3787-43a6-816f-88ae329840a5.jpg",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/News/Type?type=%E6%96%B0%E8%81%9E%E7%A8%BF&page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/News/Type?type=%E5%85%AC%E5%91%8A%E4%BA%8B%E9%A0%85&page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E7%B6%93%E6%BF%9F%E7%99%BC%E5%B1%95%E5%B1%80%E4%BB%A4%28%E6%96%B0%E5%8C%97%E7%B6%93%E5%95%86%E5%AD%97%E7%AC%AC1132270941%E8%99%9F%E4%BB%A4%E5%8F%8A%E4%BF%AE%E6%AD%A3%E9%A0%85%E7%9B%AE%E8%A1%A8%29.pdf&file=940c1ee0-ff84-48bf-8abe-a7a39fc44be4.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/about-law?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E5%B8%B8%E8%A6%8B%E5%95%8F%E7%AD%94?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=114%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E7%B6%93%E7%99%BC%E5%B1%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=62c9a2e2-a400-4a87-99af-bb4c7f56c6ea.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=113%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E7%B6%93%E7%99%BC%E5%B1%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=48015db3-9c4f-4352-940a-8d0618a48d51.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=112%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=479b53f5-7bfc-4b68-b747-d5dfdf4e0e06.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=111%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E7%B6%93%E7%99%BC%E5%B1%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=c237cf4a-57c3-4aec-ad01-26d90519270f.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=110%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=5d573eef-8321-46e8-83c8-48491ae999a4.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=109%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=ea9ca706-b771-4d1d-bfe3-5d99f07413ea.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=108%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=03148522-a33c-4a1f-baae-7fca9056846f.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=107%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&file=9ba8dcd1-dc5e-4d6e-9890-32a8720298cb.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%8F%B0%E9%9B%BB%E5%85%AC%E5%8F%B8%E8%A3%9C%E5%8A%A9%E6%96%B0%E5%8C%97%E5%B8%82%E3%80%8C%E4%BF%83%E9%80%B2%E9%9B%BB%E5%8A%9B%E9%96%8B%E7%99%BC%E7%87%9F%E9%81%8B%E5%8D%94%E5%8A%A9%E9%87%91%E3%80%8D%E9%81%8B%E7%94%A8%E6%83%85%E5%BD%A2%E8%A1%A8%EF%BC%88115%E5%B9%B4%E7%AC%AC3%E5%AD%A3%EF%BC%89.ods&file=6f216555-00fe-4fa1-a4ea-416d9337d198.ods",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E9%9B%BB%E5%8D%94%E9%87%91%E9%81%8B%E7%94%A8%E6%83%85%E5%BD%A2%E6%98%8E%E7%B4%B0%E8%A1%A8-%E9%99%B8%E5%9F%9F%E9%A2%A8%E5%8A%9B%E7%99%BC%E9%9B%BB%E8%A8%AD%E6%96%BD-115%E7%AC%AC3%E5%AD%A3.ods&file=2d1acfdd-7f96-4eb9-83f6-71da24b07470.ods",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E9%96%89%E9%8E%96%E6%80%A7%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AB%A0%E7%A8%8B%E7%AF%84%E4%BE%8B1130823.doc&file=5d92f326-4ea2-467f-a89d-ba9f60993c57.doc",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%B1%8B%E4%B8%BB%E9%99%B3%E6%83%85%E7%94%B3%E8%AB%8B%E6%9B%B8.docx&file=e9d9e650-412a-45a2-b7f7-ca0d9f59cf91.docx",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%B1%8B%E4%B8%BB%E9%99%B3%E6%83%85%E7%94%B3%E8%AB%8B%E6%9B%B8.odt&file=2c6ea8bd-ff66-4ad2-8d7d-8be7676f2143.odt",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%B1%8B%E4%B8%BB%E9%99%B3%E6%83%85%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf&file=e9578839-ae31-4cb6-adb4-246d6991c018.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%9F%8E%E9%84%89%E5%B1%80%E8%81%AF%E7%B5%A1%E9%9B%BB%E8%A9%B1.pdf&file=75988308-8299-4493-aff3-1a06d5b67bc2.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%9C%9F%E5%9F%8E%E9%A0%82%E5%9F%94%E7%94%A2%E6%A5%AD%E5%B0%88%E7%94%A8%E5%8D%80.odt&file=010426cc-eb16-4b26-b010-0e8a981f3e0d.odt",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E5%8C%97%E5%B8%82%E5%8D%80%E5%9F%9F%E8%A8%88%E7%95%AB%E6%B3%95%E5%AE%9A%E6%9B%B8%E5%9C%96%E6%A0%B8%E5%AE%9A%E7%89%88.pdf&file=f933e424-4cb1-4f50-bef7-ebfec63ae90d.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9F%8E%E9%84%89%E7%99%BC%E5%B1%95%E5%B8%B8%E7%94%A8%E6%B3%95%E4%BB%A4%E5%BD%99%E7%B7%A8%28104%E5%B9%B48%E6%9C%88%E5%87%BA%E7%89%88%29.pdf&file=4cb18960-5fcc-4a40-996c-98517a555f5b.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%B7%A5%E5%8B%99%E5%B1%80%E8%81%AF%E7%B5%A1%E9%9B%BB%E8%A9%B1.pdf&file=992d2e48-1423-42ba-ac1c-a64ac909a55b.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%BB%BA%E7%AF%89%E7%89%A9%E4%BD%BF%E7%94%A8%E9%A1%9E%E7%B5%84%E4%BD%BF%E7%94%A8%E9%A0%85%E7%9B%AE%E8%88%89%E4%BE%8B.pdf&file=3449687b-90fd-4c20-b903-872658155158.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E8%BE%A6%E7%90%86%E5%BB%BA%E7%AF%89%E7%89%A9%E4%B8%80%E5%AE%9A%E8%A6%8F%E6%A8%A1%E4%BB%A5%E4%B8%8B%E5%85%8D%E8%BE%A6%E7%90%86%E8%AE%8A%E6%9B%B4%E4%BD%BF%E7%94%A8%E5%9F%B7%E7%85%A7%E8%A6%81%E9%BB%9E.pdf&file=e4ec2dc9-4f7a-40da-901f-fa36be03094a.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E4%BD%BF%E7%94%A8%E9%A1%9E%E7%B5%84%E8%AE%8A%E6%9B%B4%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf&file=130378c6-8d14-4ab5-9ecf-cc7c25762bf3.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%85%B6%E4%BB%96%E8%AE%8A%E6%9B%B4%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf&file=b5ebb7e3-b473-4ef8-89f0-e34c136b1572.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E5%85%8D%E8%BE%A6%E7%90%86%E8%AE%8A%E6%9B%B4%E4%BD%BF%E7%94%A8%E5%9F%B7%E7%85%A7%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%E5%9C%96.pdf&file=be10bc62-e153-4325-816c-d34bb61f401e.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Card/specify_factory",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=1100909%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=90bd6266-7098-410f-87b2-87bdfb53274c.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_110%E5%B9%B4%E7%AC%AC1%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=10b31c5f-1d28-4866-9c81-2d75b07715d6.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84_109%E5%B9%B4%E7%AC%AC2%E6%AC%A1%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=3e28749f-8050-4c41-ae7b-72876cd2b914.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=1090108%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=3ab38fe2-acfc-4d79-bedb-cf83ffbc6152.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=1080725%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=15850c7d-de2c-4eb9-b7a7-646d9935e43d.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=1080522%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=7f9f65aa-fce4-4279-8b0e-104bd2b72de3.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=1080222%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84.pdf&file=c8c11c0d-6022-4f72-aa2e-b2c13bfca99a.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E5%9C%9F%E5%9C%B0%E3%80%81%E5%BB%BA%E7%89%A9%E7%99%BB%E8%A8%98%E5%89%8D%E9%A0%90%E5%AF%A9%E5%8F%8A%E6%9F%A5%E8%A9%A2",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/Upload/Download?fileName=%E6%96%B0%E5%8C%97%E5%B8%82%E7%89%B9%E5%AE%9A%E8%A1%8C%E6%A5%AD%E5%8F%8A%E7%89%B9%E6%AE%8A%E7%AE%A1%E5%88%B6%E7%87%9F%E6%A5%AD%E9%A0%85%E7%9B%AE%E6%87%89%E5%82%99%E6%96%87%E4%BB%B6%E6%9C%83%E8%BE%A6%E6%A9%9F%E9%97%9C%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&file=8dc9c94a-9a7b-45e4-be5d-43c86175a61c.pdf",
+    "reason": "non_html"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/company-registration?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/bussiness-registration2?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/factory-registration?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E9%9B%BB%E5%99%A8%E6%89%BF%E8%A3%9D?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E7%94%A8%E9%9B%BB%E8%A8%AD%E5%82%99%E6%AA%A2%E9%A9%97%E7%B6%AD%E8%AD%B7%E6%A5%AD%E5%BB%A2%E6%AD%A2%E7%99%BB%E8%A8%982?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/movable-guaranty?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Custom/新北市中小企業輔導團",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Custom/引領數位轉型應用計畫",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Custom/投資林口特定地區稅捐減免方案",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E5%B7%A5%E5%BB%A0%E7%99%BB%E8%A8%981?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%99%BB%E8%A8%98?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%99%BB%E8%A8%98?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/bussiness-registration3?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/bussiness-registration5?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/Company_Limited_by_Shares?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/List/Limited_Company?page=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Error?aspxerrorpath=/Api/News/Page",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=12",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=17",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=21",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=23",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=25",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=26",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=27",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=3",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=6",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townId=7",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=1",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=10",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=11",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=12",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=13",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=14",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=15",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=16",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=17",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=18",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=19",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=2",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=20",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=21",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=22",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=23",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=24",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=25",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=26",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=27",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=28",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=29",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=3",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=4",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=5",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=6",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=7",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=8",
+    "reason": "duplicate_content"
+  },
+  {
+    "url": "https://www.economic.ntpc.gov.tw/Api/ShoppingDistrict/Index?townid=9",
+    "reason": "duplicate_content"
+  }
+]

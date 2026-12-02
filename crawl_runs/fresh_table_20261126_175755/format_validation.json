@@ -1,0 +1,17 @@
+{
+  "files_checked": 928,
+  "source_policy": {
+    "source": "fresh_network_only",
+    "format": "table_links_v1",
+    "uses_previous_html": false,
+    "started_at": "2026-11-26T17:57:55.562971+08:00"
+  },
+  "factory_registration": {
+    "file": "工廠登記_0ae520a895c6.md",
+    "data_rows": 17,
+    "has_five_headers": true,
+    "missing_links": [],
+    "missing_fragments": []
+  },
+  "review_items": []
+}

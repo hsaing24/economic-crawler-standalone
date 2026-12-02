@@ -1,0 +1,20 @@
+# Suspension Registration
+
+URL: https://www.economic.ntpc.gov.tw/Custom/Company%20Limited%20by%20Shares%EF%BC%9ASuspension%20Registration
+
+## Suspension Registration
+
+Company Limited by Shares：Suspension Registration
+
+相關書件由新北市政府經濟發展局委託勤業眾信聯合會計師事務所製作，使用請注意維護相關權利
+
+| SN | Document | Form | Example | Attention |
+| --- | --- | --- | --- | --- |
+| 1 | Suspension Registration Application | - [Suspension Registration Application.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/66a8b575-e48f-4d0d-b1fc-0ec8f8f63a2e "Suspension Registration Application.doc(new window)") - [Suspension Registration Application.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/6f6ccaad-0b76-406a-86ca-dfd730b5969e "Suspension Registration Application.odt(new window)") | - [Suspension Registration Application(example).doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/1487bafa-6fcb-44e8-89e7-e88bcb67353f "Suspension Registration Application(example).doc(new window)") - [Suspension Registration Application(example).odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/52c7bfa3-db4d-468f-8e46-80740c0e4447 "Suspension Registration Application(example).odt(new window)") |  |
+| 2 | The photocopy of Government Agencies Approval Letter |  |  |  |
+| 3 | The photocopy of Authorization Letter |  |  | Should submit the photocopy of Authorizaion Letter If applicant appointed certified public accountant or a lawer. |
+| 4 | Authorization Letter for Collection | - [Authorization Letter for Collection.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/271b1677-6729-4c64-b451-6996da4dfd93 "Authorization Letter for Collection.doc(new window)") - [Authorization Letter for Collection.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/9de8dbe4-200a-4e53-a2bd-238334fb4025 "Authorization Letter for Collection.odt(new window)") | - [Authorization Letter for Collection(example).doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/565fa1a2-dcfd-4b22-8957-6b041602943e "Authorization Letter for Collection(example).doc(new window)") - [Authorization Letter for Collection(example).odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/5ed5bae9-daaa-4eb0-bc7e-ba0f954c7977 "Authorization Letter for Collection(example).odt(new window)") |  |
+| 5 | The photocopy of Minutes of the Board of Directors’ Meeting | - [The photocopy of Minutes of the Board of Directors’ Meeting.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/775b8b83-0983-49d3-8ec0-93d1a86e03bf "The photocopy of Minutes of the Board of Directors’ Meeting.doc(new window)") - [The photocopy of Minutes of the Board of Directors’ Meeting.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/670f674a-5ee0-48ba-bd19-e48953706637 "The photocopy of Minutes of the Board of Directors’ Meeting.odt(new window)") |  |  |
+| 6 | The photocopy of Attendance Sheets of the Board of Directors’Meeting | - [The photocopy of Attendance Sheets of the Board of Directors’Meeting.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/8eac2d2e-b756-4bc9-906d-7f62f096d22f "The photocopy of Attendance Sheets of the Board of Directors’Meeting.doc(new window)") - [The photocopy of Attendance Sheets of the Board of Directors’Meeting.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/ef92a7bb-6298-4a0d-be39-e7d4b124678f "The photocopy of Attendance Sheets of the Board of Directors’Meeting.odt(new window)") |  |  |
+| 7 | Table of Company Registration Fee | - [Table of Company Registration Fee.doc](https://www.economic.ntpc.gov.tw/Upload/FileMap/9d824f8a-7530-447f-8cc8-2178564f46c7 "Table of Company Registration Fee.doc(new window)") - [Table of Company Registration Fee.odt](https://www.economic.ntpc.gov.tw/Upload/FileMap/5d6489d2-987f-49f6-b15a-53e70dc0f793 "Table of Company Registration Fee.odt(new window)") |  | Company Registration Fee can be paid by post money order (Title: 新北市政府經濟發展局) or by cash. |
+| 8 | Processing Time |  |  | - Immediately upon Request - General Application: 4 Days - It takes 60 days If the application needs to be approved by the directors or other competent authorities. |
