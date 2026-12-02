@@ -3,3 +3,7 @@
 *.md text eol=lf
 *.json text eol=lf
 *.bat text eol=crlf
+
+# Preserve raw website snapshots byte-for-byte and avoid huge HTML diffs.
+crawl_runs/**/raw_html/*.html -text -diff
+crawl_runs/**/navigation_source.html -text -diff
